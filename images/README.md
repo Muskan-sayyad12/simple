@@ -1,0 +1,19 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Simple Website</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>Welcome to GitHub Demo</h1>
+
+</body>
+
+</html>
